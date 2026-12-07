@@ -26,7 +26,7 @@ jobs:
           - "1"
         os:
           - ubuntu-latest
-          - macOS-latest
+          - macos-26-intel
           - windows-latest
         arch:
           - x64
@@ -37,7 +37,7 @@ jobs:
             arch: x64
             allow_failure: true
           - version: "nightly"
-            os: macOS-latest
+            os: macos-26-intel
             arch: x64
             allow_failure: true
           - version: "nightly"
